@@ -23,12 +23,6 @@ O programa procura o FFmpeg automaticamente em `ffmpeg-7.1-full/bin`. Como essa 
 ## Instalação
 
 ```powershell
-# Criar ambiente virtual
-python -m venv .venv
-
-# Ativar (Windows PowerShell)
-.venv\Scripts\Activate.ps1
-
 # Instalar dependências
 pip install yt-dlp
 
@@ -74,18 +68,23 @@ pyinstaller --onefile --name BaixarMP3 baixar_mp3.py
 Se o YouTube voltar a bloquear os downloads (erro 403 / bot check), atualize o yt-dlp:
 
 ```powershell
-.venv\Scripts\python.exe -m pip install -U yt-dlp
+pip install -U yt-dlp
 ```
 
-## Estrutura do projeto
+## Estrutura necessária para funcionar
+
+Após clonar o repositório e posicionar o FFmpeg, a pasta deve ficar assim:
 
 ```
 BaixarMP3/
-├── baixar_mp3.py       # Código principal
-├── ffmpeg-7.1-full/    # FFmpeg local (ignorado pelo Git)
-├── Musicas/            # Músicas baixadas (ignorado pelo Git)
-└── .venv/              # Ambiente virtual (ignorado pelo Git)
+├── baixar_mp3.py            # Script principal (já incluído no clone)
+├── ffmpeg-7.1-full/
+│   └── bin/
+│       └── ffmpeg.exe       # FFmpeg baixado separadamente (obrigatório*)
+└── Musicas/                 # Criada automaticamente na primeira execução
 ```
+
+\* Se o FFmpeg estiver instalado no PATH do sistema (ex.: `winget install ffmpeg`), a pasta `ffmpeg-7.1-full/` é dispensada.
 
 ## Aviso legal
 
