@@ -1,0 +1,26 @@
+# Músicas baixadas
+Musicas/
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache e bytecode do Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Executável compilado (PyInstaller)
+build/
+dist/
+*.spec
+*.exe
+
+# FFmpeg local
+ffmpeg-7.1-full/
+
+# Arquivos temporários do yt-dlp
+*.part
+*.ytdl
