@@ -2,6 +2,8 @@
 
 Baixa vídeos e playlists do YouTube em MP3 320kbps, com organização automática por Artista/Álbum e gravação das tags ID3 (título, artista, álbum e capa).
 
+<!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/baixar-mp3-demo.gif mostrando a entrada de um link, a escolha de artista/álbum e a organização do arquivo resultante. -->
+
 ## Funcionalidades
 
 - Download de vídeos individuais ou playlists inteiras
@@ -62,6 +64,8 @@ O projeto pode ser compilado com [PyInstaller](https://pyinstaller.org/):
 pip install pyinstaller
 pyinstaller --onefile --name BaixarMP3 baixar_mp3.py
 ```
+
+<!-- ARTEFATO: quando um executável validado estiver publicado, adicionar aqui o link para a GitHub Release (.exe). O repositório atualmente documenta a geração local com PyInstaller, mas não apresenta um asset de release verificado. -->
 
 ## Solução de problemas
 
