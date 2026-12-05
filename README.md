@@ -8,7 +8,7 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/baixar-mp3-demo.gif" alt="Demonstração do BaixarMP3" width="78%">
+  <img src="docs/media/baixar-mp3-demo.gif" alt="Demonstração do BaixarMP3" width="680">
 </p>
 -->
 
