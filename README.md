@@ -2,8 +2,15 @@
 
 Baixa vídeos e playlists do YouTube em MP3 320kbps, com organização automática por Artista/Álbum e gravação das tags ID3 (título, artista, álbum e capa).
 
-<!-- MÍDIA: inserir GIF ou vídeo curto em docs/media/baixar-mp3-demo.gif mostrando a entrada de um link, a escolha de artista/álbum e a organização do arquivo resultante. -->
-<!-- ![Demonstração do BaixarMP3](docs/media/baixar-mp3-demo.gif) -->
+<!-- MÍDIA:
+- inserir GIF ou vídeo curto em docs/media/baixar-mp3-demo.gif mostrando a entrada de um link, a escolha de artista/álbum e a organização do arquivo resultante.
+Depois de enviar os arquivos para docs/media/, remova somente os delimitadores HTML que envolvem a galeria abaixo para exibi-la.
+-->
+<!--
+<p align="center">
+  <img src="docs/media/baixar-mp3-demo.gif" alt="Demonstração do BaixarMP3" width="78%">
+</p>
+-->
 
 ## Funcionalidades
 
